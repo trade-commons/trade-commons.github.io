@@ -184,6 +184,25 @@
     Several connectors existing, since its whole value is removing what they would otherwise each
     reimplement.
 
+- id: volumetric-accounting
+  name: Volumetric accounting
+  summary: >-
+    The append-only log that facility-level material accounting runs on. Salted Merkle entries with
+    inclusion and consistency proofs short enough to travel in a product passport, a sum-committing
+    tree so a buyer can check a cap without reading anyone's sales book, and every entry bound by
+    hash to the evidence behind it rather than to a URL that may rot. Ships with a simulator that
+    drives it over synthetic chains, which is how the questions about branching factor, lot structure
+    and how far a quantity travels get answered before a pilot pays to find out.
+  tier: library
+  maturity: proposed
+  standards:
+    - UNTP
+    - W3C Verifiable Credentials
+    - Certificate Transparency
+    - did:webvh
+  imports:
+    - vckit
+
 # --- Services ----------------------------------------------------------------------------------
 
 - id: blind-witness
@@ -323,6 +342,7 @@
     on a conformity assessment.
   imports:
     - vckit
+    - volumetric-accounting
   composedOf:
     - blind-witness
 
