@@ -1,0 +1,15 @@
+# Calls the foundation's DCO check.
+name: DCO
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions: {}
+
+jobs:
+  dco:
+    name: DCO
+    permissions:
+      contents: read
+    uses: trade-commons/.github/.github/workflows/dco.yml@main
