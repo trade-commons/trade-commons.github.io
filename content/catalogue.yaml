@@ -37,8 +37,8 @@
   tier: library
   maturity: production
   home:
-    org: uncefact
-    url: https://github.com/uncefact/project-vckit
+    org: trade-commons
+    url: https://github.com/trade-commons/vckit
   standards:
     - W3C Verifiable Credentials
     - W3C Decentralised Identifiers
@@ -47,8 +47,8 @@
   maintainer: UN/CEFACT UNTP project team
   operated: false
   origin: >-
-    Moving in from the uncefact GitHub organisation, where it was only ever in the wrong place. Not
-    yet scheduled.
+    Moved in from the uncefact GitHub organisation with its history, and relicensed from GPL-3.0 to
+    Apache-2.0 on the move. Built on the Veramo agent framework.
 
 - id: storage
   name: Storage Service
